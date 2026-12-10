@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Paso Food – Burgers à Souk Ahras</title>
+<meta name="description" content="El Paso Food, restaurant de burgers, tacos, fajitas et sushis à Souk Ahras. Ouvert de 11h à 21h, livraison disponible : 0670 03 03 41.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Josefin+Sans:wght@300;600;700&family=Lilita+One&family=Playfair+Display:wght@800&family=Titan+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4EADB; --paper2:#E9DAC4; --card:#FFFFFF; --brown:#6E3B2C; --ink:#1A1A1A;
+  --muted:#5E5048; --red:#E3262B; --pink:#F48FC0; --neon:#FF5FB0; --yellow:#FFE27A; --gold:#F7C52B; --orange:#F2561D;
+  color-scheme:light; box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+/* Crumpled paper like the menu posters */
+body{margin:0;font-family:"Josefin Sans",system-ui,sans-serif;font-weight:300;color:var(--ink);line-height:1.5;background-color:var(--paper);
+  background-image:
+   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23f)'/%3E%3C/svg%3E"),
+   radial-gradient(circle at 15% 10%,var(--paper2),transparent 35%),radial-gradient(circle at 85% 70%,var(--paper2),transparent 40%);
+  background-attachment:fixed}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--neon);outline-offset:3px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:800;color:var(--brown);margin:0;line-height:1.05;text-align:center}
+h2{font-size:clamp(2.4rem,8vw,3.6rem)}
+.flourish{text-align:center;color:var(--brown);margin:2px 0 26px;font-size:1.3rem;letter-spacing:4px}
+section{padding:56px 0}
+.btn,.tag,.tabs button,.sz small{font-family:"Lilita One",Impact,sans-serif;font-weight:400}
+
+/* Hero like the promo poster: brush stripes red / yellow / black */
+.hero{text-align:center;padding:36px 0 40px;overflow:hidden}
+.hero img.logo{width:min(220px,56vw)}
+.hero h1{font-size:clamp(3rem,12vw,5.5rem);margin-top:8px}
+.stripe{display:block;width:fit-content;max-width:94vw;margin:10px auto 0;padding:8px 28px;font-family:"Lilita One",sans-serif;font-size:clamp(1.3rem,5vw,2rem);transform:rotate(-2deg);
+  border-radius:4px 18px 6px 22px}
+.stripe.r{background:var(--red);color:#fff}
+.stripe.y{background:var(--gold);color:#000;transform:rotate(1.5deg)}
+.stripe.k{background:#000;color:#fff;font-size:1.1rem;transform:rotate(-1deg)}
+.hero p{font-size:1.15rem;margin:18px auto 22px;max-width:36ch}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;font-size:1.15rem;background:#000;color:#fff}
+.btn.red{background:var(--red)}
+.strip{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:24px}
+.tag{background:var(--yellow);color:var(--red);padding:5px 14px;border-radius:10px;font-size:1.05rem}
+.dish{width:min(420px,88vw);border-radius:18px;margin:30px auto 0;display:block}
+
+/* Tabs like the TENDER / BREASTS labels */
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin-bottom:10px}
+.tabs button{flex:none;font-size:1.1rem;border:0;background:var(--yellow);color:var(--red);padding:8px 18px;border-radius:12px;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--red);color:#fff}
+
+/* Menu cards */
+.gt{font-family:"Playfair Display",serif;font-weight:800;font-size:1.9rem;color:var(--brown);margin:30px 0 12px;display:flex;align-items:center;gap:12px}
+.gt::after{content:"";flex:1;height:2px;background:var(--brown)}
+.menu-grid{display:grid;gap:14px}
+@media(min-width:760px){.menu-grid{grid-template-columns:1fr 1fr}}
+.it{background:var(--card);border-radius:12px;padding:12px 16px 12px 56px;position:relative}
+.it .n{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:34px;padding:8px 0;text-align:center;font-family:"Josefin Sans",sans-serif;font-weight:700;font-size:1.3rem;
+  color:#fff;text-shadow:0 0 4px var(--neon),0 0 10px var(--neon);border-left:2px solid #222;border-radius:12px 0 0 12px;background:#F6EEE8}
+.it h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.45rem;margin:0;padding-right:84px;line-height:1.15}
+.it p{margin:4px 0 0;color:var(--muted);font-size:.95rem;letter-spacing:.2px}
+.price,.sz b{font-family:"Titan One","Lilita One",sans-serif;font-weight:400;color:#000;
+  text-shadow:-2px -2px 0 var(--pink),2px -2px 0 var(--pink),-2px 2px 0 var(--pink),2px 2px 0 var(--pink),0 0 10px var(--pink)}
+.it .price{position:absolute;right:14px;top:8px;font-size:2rem}
+.it.multi{padding-left:16px}
+.it.multi h3{padding-right:0}
+.sz{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.sz span{display:flex;flex-direction:column;align-items:center;gap:4px}
+.sz small{background:#000;color:#fff;border-radius:8px;padding:1px 9px;font-size:.95rem}
+.sz b{font-size:1.5rem}
+.note{text-align:center;margin:18px 0 0}
+.note span{font-family:"Lilita One",sans-serif;background:var(--red);color:#fff;padding:4px 12px;border-radius:10px;margin-right:6px}
+
+/* Info */
+.info{display:grid;gap:24px}
+@media(min-width:760px){.info{grid-template-columns:1fr 1fr}}
+.box{background:var(--card);border-radius:12px;padding:24px}
+.box h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.6rem;color:var(--brown);margin:0 0 6px}
+.box p{margin:6px 0}
+.map{width:100%;min-height:300px;border:0;border-radius:12px}
+footer{border-top:2px solid var(--brown);margin:0 18px;padding:22px 0 90px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-weight:600}
+footer a{text-decoration:none}
+.call{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--red);color:#fff;text-decoration:none;
+  padding:14px 20px;border-radius:999px;font-family:"Lilita One",sans-serif;font-size:1.1rem;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="logo" src="logo.png" alt="Logo El Paso Fast Food">
+  <h1>EL PASO FOOD</h1>
+  <div class="flourish" style="margin:4px 0 0">~ ❦ ~</div>
+  <span class="stripe r" lang="ar" dir="rtl">طازج · سخون · لذيذ</span>
+  <span class="stripe y">Burger · Tacos · Fajitas · Sushi</span>
+  <span class="stripe k">Livraison disponible · 0670 03 03 41</span>
+  <p>Restaurant fast food à Souk Ahras. Soyez toujours les bienvenus !</p>
+  <div class="btns">
+    <a class="btn red" href="#menu">Voir le menu</a>
+    <a class="btn" href="tel:+213670030341">Commander</a>
+  </div>
+  <img class="dish" src="burger.jpg" alt="Burger El Paso avec frites">
+</header>
+
+<main>
+<section id="menu">
+  <div class="wrap">
+    <h2>Notre menu</h2>
+    <div class="flourish">~ ❦ ~</div>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div id="cat"></div>
+  </div>
+</section>
+
+<section id="infos">
+  <div class="wrap">
+    <h2>Venez nous voir</h2>
+    <div class="flourish">~ ❦ ~</div>
+    <div class="info">
+      <div class="box">
+        <h3>Horaires</h3>
+        <p>Ouvert de <b>11h à 21h</b>, 6 jours sur 7</p>
+        <h3 style="margin-top:20px">Livraison disponible</h3>
+        <p>Appelez-nous pour commander :</p>
+        <p><a class="btn red" href="tel:+213670030341">0670 03 03 41</a></p>
+        <h3 style="margin-top:20px">Adresse</h3>
+        <p>Souk Ahras</p>
+        <p><a class="btn" href="https://maps.app.goo.gl/rGrBg8CftfpnTNKCA" target="_blank" rel="noopener">Itinéraire Google Maps</a></p>
+      </div>
+      <iframe class="map" title="Carte El Paso Food" loading="lazy" src="https://www.google.com/maps?q=El+Paso+Food+Souk+Ahras&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><a href="https://www.facebook.com/share/1CgPuoPnrW" target="_blank" rel="noopener">Facebook : El Paso 41</a><a href="https://www.instagram.com/el_paso_41/" target="_blank" rel="noopener">Instagram : @el_paso_41</a><a href="tel:+213670030341">📞 06 70 03 03 41</a></footer>
+<a class="call" href="tel:+213670030341">📞 Commander</a>
+
+<script>
+const G="Gratiné : +100 DA (gruyère, camembert, cheddar, gouda ou mozzarella)";
+const M={
+"Burgers":[{n:G,i:[["Burger classique",280,"Poulet 50g, salade, tomate, gruyère, sauce classique"],["Burger poulet",300,"Poulet 60g, salade, tomate, gruyère, sauce olive"],["Burger crispy",450,"Crispy 80g, salade, tomate, cornichon, oignon caramélisé, gruyère, sauce burger"],["Burger cheese",450,"Viande 80g, salade, tomate, cornichon, oignon caramélisé, double gruyère, sauce burger"],["Burger extra cheese",550,"Viande 100g, cornichon, triple gruyère, sauce burger"],["Smash burger",550,"2 viandes 70g, tomate, sauce olive, 2 gruyère, oignon caramélisé"],["Burger double",650,"2 viandes 80g, salade, tomate, cornichon, double gruyère, sauce burger, oignon caramélisé"],["Burger triple",900,"3 viandes 80g, salade, tomate, cornichon, triple gruyère, sauce burger, oignon caramélisé"],["Burger BBQ",600,"Viande 140g, gruyère, oignon caramélisé, sauce BBQ"],["Mushroom burger",750,"Viande 120g, champignons, salade, tomate, gruyère, sauce algérienne"],["Burger algérois",1000,"2 viandes 80g, 100g merguez, camembert, cornichon, gruyère, sauce derssa"],["Raclette El Paso",1000,"Viande 120g, dinde fumée 100g, salade, tomate, gruyère, sauce algérienne"],["Burger double crispy",700,"Double poulet crispy 80g, oignon caramélisé, cornichons, 3 gruyère, sauce burger"],["Burger viande",350,"Viande 80g, salade, tomate, gruyère, sauce burger"]]}],
+"Tacos":[{t:"Tacos",s:["M","L","XL","XXL"],i:[["Tacos au choix",[500,700,1000,1500],"Poulet mariné, viande, crispy, kebda ou merguez"],["Tacos poulet",[450,650,850,1300]],["Supplément fromage",[100,150,200,250],"Gruyère, camembert, cheddar, gouda ou mozzarella"]]},
+ {t:"Tacos spécial (taille standard)",i:[["Crevette",900],["Traditionnelle",850],["Poulet 3 fromages",700],["Thon",600]]},
+ {n:"Sauces : mayo, classique, olive, burger, BBQ, algérienne, tartare, piquante, grecque, ail"}],
+"Fajitas":[{s:["S","M","L","XL"],n:G,i:[["Fajitas au choix",[400,600,800,1100],"Original, viande, crispy, kebda ou merguez"],["Fajitas poulet",[300,400,600,1000]]]}],
+"Sandwichs":[{n:G,i:[["Sandwich viande",400,"Viande 100g, frites, sauce tartare, sauce fromagère"],["Sandwich poulet",300,"Poulet 100g, frites, sauce algérienne, sauce fromagère"],["Sandwich kebda",400,"Foie 100g, frites, sauce ail, m3adnous"],["Sandwich crispy",400,"Poulet pané 100g, frites, sauce tartare, sauce fromagère"],["Sandwich merguez",400,"Merguez 100g, frites, sauce algérienne, oignon"],["Sandwich thon",400,"Thon 70g, frites, sauce algérienne, oignon, œuf"],["Sandwich frite omelette",180,"Frites, œuf, fromage blanc, sauce algérienne"]]}],
+"Chicken crispy":[{t:"Tenders",s:["3 pcs","6 pcs","9 pcs"],i:[["Tender",[500,900,1300]],["Breasts",[400,800,1200]]]},{s:["4 pcs","8 pcs","12 pcs"],i:[["Mélange",[650,1100,1500]]]},
+ {t:"Sticks cheese crispy",s:["2 pcs","4 pcs","6 pcs"],i:[["Gruyère",[400,600,900]],["Cheddar",[350,550,850]],["Mozzarella",[200,450,650]]]},
+ {t:"Family box",i:[["Family box 1",1800,"4 burgers viande, 4 pièces mozzarella, 1 L boisson"],["Family box 2",2000,"4 burgers viande, 4 pièces breasts, 1 L boisson"],["Family box 3",2500,"4 burgers viande, 4 breasts, 4 mozzarella, 1 L boisson"]]}],
+"Poutine & riz":[{i:[["Poutine poulet",550],["Poutine viande",650],["Poutine crispy",600],["Poutine kebda",700],["Poutine merguez",700],["Rice crispy",600,"Riz, sauce fromagère, poulet crispy, ketchup, m3adnous"],["Rice hot crispy",700,"Riz, sauce fromagère, poulet crispy, ketchup, m3adnous, sauce piquante"]]}],
+"Salades & pasta":[{t:"Salades",i:[["Salade César",450,"Salade, tomate cerise, concombre, maïs, poulet crispy, croûtons"],["Salade fraîche",300,"Salade, tomate, concombre, maïs, œuf, olives, herbes"],["Salade El Paso",700,"Chou rouge, concombre, avocat, carotte, poulet crispy"],["Salade italienne",600,"Tomates fraîches, mozzarella, basilic, huile d’olive"]]},
+ {t:"Pasta",i:[["Pasta simple",500],["Pasta bolognaise",650],["Pasta aux crevettes",800],["Pasta 4 fromages",700],["Pasta aux champignons",650],["Pasta merguez",700],["Pasta crevette",950]]}],
+"Sushi":[{t:"Hosomaki",s:["4 pcs","8 pcs","8 crispy"],i:[["Avocat",[500,900,1000]],["Poulet",[450,850,950]],["Thon",[400,750,850]],["Crevette",[550,1100,1200]]]},
+ {t:"Futomaki",s:["4 pcs","8 pcs"],i:[["Maki végé",[450,800]],["Maki chicken",[500,850]],["Maki thon",[450,750]],["Maki dorade",[650,1300]]]},
+ {t:"California roll",s:["4 pcs","8 pcs"],i:[["California poulet",[550,850]],["Tuna roll",[500,800]],["Tiger roll",[650,1200]],["Dorade roll",[750,1300]]]},
+ {t:"Crunchy roll",s:["4 pcs","8 pcs"],i:[["Chicken crunchy",[600,900]],["Thon crunchy",[550,850]],["Crevette crunchy",[700,1200]],["Surimi crunchy",[750,1250]]]},
+ {t:"Rouleaux du chef (8 pcs)",i:[["Crispy roll",900],["Vert dragon",1500],["Momo",1200],["El Paso roll",1800]]},
+ {t:"Mix box",i:[["Mix 8",1200],["Mix 16",2400],["Mix 24 crunchy",4500],["Mix 40",8500]]}],
+"Frites":[{s:["S","M","L"],n:G,i:[["Frites",[100,150,200]],["+ Sauce",[50,100,150]],["+ Fromage",[100,200,300]],["+ Épices",[30,50,80]]]}],
+"Menu enfant":[{n:"Avec frites, jus et jeu surprise",i:[["Burger kids",600],["Nuggets kids",600],["Pizza kids",600]]}],
+"Boissons":[{i:[["Gazeuse 1 L",150],["Jus 1 L",150],["Eau minérale 1 L",50],["Gazeuse 33 cl",80],["Eau 0,5 L",30],["Jus 33 cl",70],["Jus canette 33 cl",80],["Gazeuse 24 cl",50],["Hamoud cannelle 33 cl",100],["Chocolat 20 cl",70],["Jus au lait 20 cl",50],["Jus 20 cl",40]]}]};
+const tabs=document.getElementById("tabs"),cat=document.getElementById("cat");
+function show(k){let c=0;
+  [...tabs.children].forEach(b=>b.setAttribute("aria-selected",b.textContent===k));
+  cat.innerHTML=M[k].map(g=>`${g.t?`<h3 class="gt">${g.t}</h3>`:""}<div class="menu-grid">${(g.i||[]).map(([n,p,d])=>
+    Array.isArray(p)?`<div class="it multi"><h3>${n}</h3>${d?`<p>${d}</p>`:""}<div class="sz">${p.map((x,j)=>`<span><small>${g.s[j]}</small><b>${x}</b></span>`).join("")}</div></div>`
+    :`<div class="it"><span class="n">${++c}</span><span class="price">${p}</span><h3>${n}</h3>${d?`<p>${d}</p>`:""}</div>`).join("")}</div>${g.n?`<p class="note">${g.n.replace(/^Gratiné/,"<span>Gratiné</span>")}</p>`:""}`).join("");
+}
+Object.keys(M).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.setAttribute("role","tab");b.onclick=()=>show(k);tabs.append(b)});
+show("Burgers");
+</script>
+</body>
+</html>
