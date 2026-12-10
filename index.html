@@ -1,145 +1,177 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>El Paso Food – Burgers à Souk Ahras</title>
-<meta name="description" content="El Paso Food, restaurant de burgers, tacos, fajitas et sushis à Souk Ahras. Ouvert de 11h à 21h, livraison disponible : 0670 03 03 41.">
+<title>El Paso Food – Fast food à Souk Ahras</title>
+<meta name="description" content="El Paso Food, Souk Ahras : burgers, tacos, fajitas, sushi. Commandez sur WhatsApp, livraison dans tout Souk Ahras. 0670 03 03 41.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Josefin+Sans:wght@300;600;700&family=Lilita+One&family=Playfair+Display:wght@800&family=Titan+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=DM+Serif+Display&family=Josefin+Sans:wght@300;400;700&family=Lilita+One&family=Playfair+Display:wght@800;900&family=Titan+One&display=swap" rel="stylesheet">
 <style>
-:root{
-  --paper:#F4EADB; --paper2:#E9DAC4; --card:#FFFFFF; --brown:#6E3B2C; --ink:#1A1A1A;
-  --muted:#5E5048; --red:#E3262B; --pink:#F48FC0; --neon:#FF5FB0; --yellow:#FFE27A; --gold:#F7C52B; --orange:#F2561D;
-  color-scheme:light; box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth}
-/* Crumpled paper like the menu posters */
-body{margin:0;font-family:"Josefin Sans",system-ui,sans-serif;font-weight:300;color:var(--ink);line-height:1.5;background-color:var(--paper);
-  background-image:
-   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23f)'/%3E%3C/svg%3E"),
-   radial-gradient(circle at 15% 10%,var(--paper2),transparent 35%),radial-gradient(circle at 85% 70%,var(--paper2),transparent 40%);
-  background-attachment:fixed}
-a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid var(--neon);outline-offset:3px}
-.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
-h1,h2{font-family:"Playfair Display",Georgia,serif;font-weight:800;color:var(--brown);margin:0;line-height:1.05;text-align:center}
-h2{font-size:clamp(2.4rem,8vw,3.6rem)}
-.flourish{text-align:center;color:var(--brown);margin:2px 0 26px;font-size:1.3rem;letter-spacing:4px}
-section{padding:56px 0}
-.btn,.tag,.tabs button,.sz small{font-family:"Lilita One",Impact,sans-serif;font-weight:400}
-
-/* Hero like the promo poster: brush stripes red / yellow / black */
-.hero{text-align:center;padding:36px 0 40px;overflow:hidden}
-.hero img.logo{width:min(220px,56vw)}
-.hero h1{font-size:clamp(3rem,12vw,5.5rem);margin-top:8px}
-.stripe{display:block;width:fit-content;max-width:94vw;margin:10px auto 0;padding:8px 28px;font-family:"Lilita One",sans-serif;font-size:clamp(1.3rem,5vw,2rem);transform:rotate(-2deg);
-  border-radius:4px 18px 6px 22px}
-.stripe.r{background:var(--red);color:#fff}
-.stripe.y{background:var(--gold);color:#000;transform:rotate(1.5deg)}
-.stripe.k{background:#000;color:#fff;font-size:1.1rem;transform:rotate(-1deg)}
-.hero p{font-size:1.15rem;margin:18px auto 22px;max-width:36ch}
-.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;font-size:1.15rem;background:#000;color:#fff}
+:root{--paper:#F4EADB;--paper2:#E7D6BE;--card:#FFFDF9;--brown:#6E3B2C;--ink:#1C1714;--muted:#6F6157;--red:#E3262B;--pink:#F48FC0;--neon:#FF5FB0;--yellow:#FFE27A;--gold:#F7C52B;--line:rgba(110,59,44,.18);
+ --shadow:0 1px 0 rgba(110,59,44,.08),0 10px 24px -14px rgba(60,30,15,.35);color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;font-family:"Josefin Sans",system-ui,sans-serif;color:var(--ink);line-height:1.5;background-color:var(--paper);padding-bottom:env(safe-area-inset-bottom,0px);
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .2 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23f)'/%3E%3C/svg%3E");background-attachment:fixed}
+[dir=rtl] body,[dir=rtl] .ui{font-family:"Cairo",sans-serif}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--neon);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.serif{font-family:"Playfair Display",Georgia,serif;font-weight:900;color:var(--brown)}
+[dir=rtl] .serif{font-family:"Cairo",sans-serif}
+.pr{font-family:"Titan One",sans-serif;color:#000;text-shadow:-2px -2px 0 var(--pink),2px -2px 0 var(--pink),-2px 2px 0 var(--pink),2px 2px 0 var(--pink),0 0 10px var(--pink)}
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(244,234,219,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.bar .wrap{display:flex;align-items:center;gap:12px;height:62px}
+.bar img{width:42px;height:42px}
+.bar b{font-family:"Lilita One";font-weight:400;font-size:1.3rem;color:var(--brown);flex:1}
+.lang{border:2px solid var(--brown);background:none;border-radius:999px;padding:4px 12px;font-weight:700;color:var(--brown)}
+.cartbtn{background:var(--red);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-family:"Lilita One";font-size:1.05rem;display:flex;gap:8px;align-items:center}
+.cartbtn i{font-style:normal;background:#fff;color:var(--red);border-radius:999px;min-width:22px;padding:0 6px;text-align:center}
+/* hero */
+.hero .wrap{display:grid;gap:10px;align-items:center;padding-top:28px;padding-bottom:30px}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1.05fr .95fr;padding-top:48px}}
+.hero h1{font-size:clamp(3rem,11vw,6.2rem);line-height:.95;margin:0}
+.hero h1 span{display:block;font-family:"Lilita One";font-weight:400;color:var(--red);font-size:.42em;letter-spacing:1px;margin-top:10px}
+[dir=rtl] .hero h1 span{font-family:"Cairo";font-weight:900}
+.stripe{display:inline-block;margin:16px 0 0;padding:6px 22px;font-family:"Lilita One";font-size:clamp(1.2rem,4vw,1.6rem);background:var(--gold);transform:rotate(-1.5deg);border-radius:4px 16px 6px 18px}
+.stripe.k{background:#000;color:#fff;font-family:"Cairo";font-weight:900;margin-inline-start:8px;transform:rotate(1.5deg)}
+.lead{font-size:1.15rem;max-width:40ch;color:var(--muted);margin:18px 0 22px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:999px;text-decoration:none;font-family:"Lilita One";font-size:1.12rem;background:#000;color:#fff;border:0}
 .btn.red{background:var(--red)}
-.strip{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:24px}
-.tag{background:var(--yellow);color:var(--red);padding:5px 14px;border-radius:10px;font-size:1.05rem}
-.dish{width:min(420px,88vw);border-radius:18px;margin:30px auto 0;display:block}
-
-/* Tabs like the TENDER / BREASTS labels */
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 14px;margin-bottom:10px}
-.tabs button{flex:none;font-size:1.1rem;border:0;background:var(--yellow);color:var(--red);padding:8px 18px;border-radius:12px;cursor:pointer}
-.tabs button[aria-selected="true"]{background:var(--red);color:#fff}
-
-/* Menu cards */
-.gt{font-family:"Playfair Display",serif;font-weight:800;font-size:1.9rem;color:var(--brown);margin:30px 0 12px;display:flex;align-items:center;gap:12px}
-.gt::after{content:"";flex:1;height:2px;background:var(--brown)}
-.menu-grid{display:grid;gap:14px}
-@media(min-width:760px){.menu-grid{grid-template-columns:1fr 1fr}}
-.it{background:var(--card);border-radius:12px;padding:12px 16px 12px 56px;position:relative}
-.it .n{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:34px;padding:8px 0;text-align:center;font-family:"Josefin Sans",sans-serif;font-weight:700;font-size:1.3rem;
-  color:#fff;text-shadow:0 0 4px var(--neon),0 0 10px var(--neon);border-left:2px solid #222;border-radius:12px 0 0 12px;background:#F6EEE8}
-.it h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:1.45rem;margin:0;padding-right:84px;line-height:1.15}
-.it p{margin:4px 0 0;color:var(--muted);font-size:.95rem;letter-spacing:.2px}
-.price,.sz b{font-family:"Titan One","Lilita One",sans-serif;font-weight:400;color:#000;
-  text-shadow:-2px -2px 0 var(--pink),2px -2px 0 var(--pink),-2px 2px 0 var(--pink),2px 2px 0 var(--pink),0 0 10px var(--pink)}
-.it .price{position:absolute;right:14px;top:8px;font-size:2rem}
-.it.multi{padding-left:16px}
-.it.multi h3{padding-right:0}
-.sz{display:flex;gap:14px;flex-wrap:wrap;margin-top:10px;align-items:center}
-.sz span{display:flex;flex-direction:column;align-items:center;gap:4px}
-.sz small{background:#000;color:#fff;border-radius:8px;padding:1px 9px;font-size:.95rem}
-.sz b{font-size:1.5rem}
-.note{text-align:center;margin:18px 0 0}
-.note span{font-family:"Lilita One",sans-serif;background:var(--red);color:#fff;padding:4px 12px;border-radius:10px;margin-right:6px}
-
-/* Info */
-.info{display:grid;gap:24px}
-@media(min-width:760px){.info{grid-template-columns:1fr 1fr}}
-.box{background:var(--card);border-radius:12px;padding:24px}
-.box h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.6rem;color:var(--brown);margin:0 0 6px}
-.box p{margin:6px 0}
-.map{width:100%;min-height:300px;border:0;border-radius:12px}
-footer{border-top:2px solid var(--brown);margin:0 18px;padding:22px 0 90px;display:flex;justify-content:center;gap:28px;flex-wrap:wrap;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:.95rem;font-weight:700}
+.shot{position:relative;justify-self:center;width:min(460px,90vw)}
+.shot::before{content:"";position:absolute;inset:6% -4% -2% 8%;background:var(--red);border-radius:46% 54% 40% 60%/55% 45% 55% 45%;transform:rotate(-6deg)}
+.shot img{position:relative;width:100%;border-radius:28px;display:block;box-shadow:0 30px 50px -25px rgba(0,0,0,.6)}
+.badge{position:absolute;right:-6px;bottom:22px;background:#000;color:#fff;border-radius:50%;width:104px;height:104px;display:grid;place-items:center;text-align:center;font-family:"Cairo";font-weight:900;line-height:1.15;transform:rotate(-10deg);border:3px solid var(--gold)}
+/* new */
+.new{display:grid;gap:18px;align-items:center;background:var(--card);border-radius:24px;padding:18px;box-shadow:var(--shadow);margin-top:10px}
+@media(min-width:760px){.new{grid-template-columns:1.2fr 1fr;padding:26px 32px}}
+.new img{width:100%;border-radius:16px}
+.kick{font-family:"Lilita One";color:var(--red);font-size:1.1rem}
+.new h2{font-size:clamp(2rem,5vw,2.8rem);margin:4px 0 8px;line-height:1.05}
+/* menu */
+section{padding:46px 0}
+.ttl{text-align:center;font-size:clamp(2.4rem,7vw,3.6rem);margin:0}
+.orn{text-align:center;color:var(--brown);letter-spacing:4px;margin-bottom:18px}
+.tabs{position:sticky;top:62px;z-index:15;background:rgba(244,234,219,.95);backdrop-filter:blur(8px);padding:10px 0;margin:0 -18px 8px;padding-inline:18px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;border:0;background:var(--yellow);color:var(--red);padding:9px 16px;border-radius:12px;font-family:"Lilita One";font-size:1.05rem}
+[dir=rtl] .tabs button{font-family:"Cairo";font-weight:900}
+.tabs button[aria-selected=true]{background:var(--red);color:#fff}
+.gt{font-family:"Playfair Display",serif;font-weight:900;font-size:1.7rem;color:var(--brown);margin:26px 0 12px;display:flex;align-items:center;gap:12px}
+.gt::after{content:"";flex:1;height:2px;background:var(--line)}
+.grid{display:grid;gap:14px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1060px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.it{background:var(--card);border-radius:18px;box-shadow:var(--shadow);display:flex;gap:14px;padding:12px;align-items:flex-start}
+.it img{width:96px;height:96px;object-fit:cover;border-radius:14px;flex:none;background:var(--paper2)}
+.it .tx{flex:1;min-width:0}
+.it h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.3rem;margin:2px 0 0;line-height:1.15}
+.it p{margin:4px 0 0;color:var(--muted);font-size:.9rem;line-height:1.35}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:8px;gap:8px}
+.row .pr{font-size:1.5rem}
+.add{border:0;background:var(--red);color:#fff;width:38px;height:38px;border-radius:12px;font-size:1.5rem;line-height:1;flex:none}
+.sz{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.sz button{border:1.5px solid var(--ink);background:var(--card);border-radius:10px;padding:3px 8px;display:flex;gap:6px;align-items:center}
+.sz small{background:#000;color:#fff;border-radius:6px;padding:0 6px;font-family:"Lilita One";font-size:.85rem}
+.sz b{font-family:"Titan One";font-weight:400;font-size:1rem}
+.sz button:hover,.add:hover{filter:brightness(1.1)}
+.note{text-align:center;margin:18px 0 0;color:var(--muted)}
+/* info */
+.info{display:grid;gap:16px}
+@media(min-width:760px){.info{grid-template-columns:repeat(3,1fr)}}
+.box{background:var(--card);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.box h3{font-family:"DM Serif Display",serif;font-weight:400;font-size:1.45rem;color:var(--brown);margin:0 0 6px}
+[dir=rtl] .box h3,[dir=rtl] .it h3{font-family:"Cairo";font-weight:900}
+.box p{margin:4px 0}
+.map{width:100%;height:300px;border:0;border-radius:18px;margin-top:16px}
+footer{border-top:2px solid var(--brown);margin:30px 18px 0;padding:22px 0 100px;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;font-weight:700}
 footer a{text-decoration:none}
-.call{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:var(--red);color:#fff;text-decoration:none;
-  padding:14px 20px;border-radius:999px;font-family:"Lilita One",sans-serif;font-size:1.1rem;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+/* cart */
+.fab{position:fixed;inset-inline:16px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:25;display:none;justify-content:space-between;align-items:center;background:#000;color:#fff;border:0;border-radius:18px;padding:14px 18px;font-family:"Lilita One";font-size:1.15rem;box-shadow:0 12px 30px -10px rgba(0,0,0,.6);max-width:560px;margin:0 auto}
+.fab.on{display:flex}
+.fab .pr{color:#fff;text-shadow:0 0 8px var(--neon)}
+.sheet{position:fixed;inset:0;z-index:40;background:rgba(20,10,5,.45);display:none}
+.sheet.on{display:block}
+.panel{position:absolute;inset-inline-end:0;top:0;bottom:0;width:min(440px,100%);background:var(--paper);display:flex;flex-direction:column;padding:calc(16px + env(safe-area-inset-top,0px)) 18px calc(16px + env(safe-area-inset-bottom,0px))}
+.panel header{display:flex;justify-content:space-between;align-items:center}
+.panel h2{margin:0;font-size:2rem}
+.x{border:0;background:#000;color:#fff;width:38px;height:38px;border-radius:12px;font-size:1.2rem}
+.lines{flex:1;overflow:auto;margin:12px 0}
+.ln{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:10px 12px;margin-bottom:8px}
+.ln .nm{flex:1;font-weight:700}
+.ln .nm small{display:block;color:var(--muted);font-weight:400}
+.q{display:flex;align-items:center;gap:6px}
+.q button{border:0;width:28px;height:28px;border-radius:8px;background:var(--yellow);color:var(--red);font-weight:700}
+.tot{display:flex;justify-content:space-between;font-family:"Lilita One";font-size:1.3rem;margin:6px 0}
+.dl{color:var(--muted);font-size:.92rem;margin:0 0 10px}
+.panel input,.panel select{width:100%;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font:inherit;margin-bottom:8px}
+.wa{width:100%;justify-content:center;background:#1FAF55;font-size:1.2rem}
+.empty{text-align:center;color:var(--muted);margin-top:40px}
+.toast{position:fixed;left:50%;top:80px;transform:translateX(-50%);background:#000;color:#fff;padding:8px 16px;border-radius:999px;z-index:50;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div class="bar"><div class="wrap">
+  <img src="logo.png" alt="El Paso"><b>El Paso Food</b>
+  <button class="lang" id="lang">عربي</button>
+  <button class="cartbtn ui" id="openCart"><span data-t="cart">Panier</span><i id="cnt">0</i></button>
+</div></div>
 
-<header class="hero">
-  <img class="logo" src="logo.png" alt="Logo El Paso Fast Food">
-  <h1>EL PASO FOOD</h1>
-  <div class="flourish" style="margin:4px 0 0">~ ❦ ~</div>
-  <span class="stripe r" lang="ar" dir="rtl">طازج · سخون · لذيذ</span>
-  <span class="stripe y">Burger · Tacos · Fajitas · Sushi</span>
-  <span class="stripe k">Livraison disponible · 0670 03 03 41</span>
-  <p>Restaurant fast food à Souk Ahras. Soyez toujours les bienvenus !</p>
-  <div class="btns">
-    <a class="btn red" href="#menu">Voir le menu</a>
-    <a class="btn" href="tel:+213670030341">Commander</a>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1 class="serif">El Paso Food<span data-t="mood">Good Food, Good Mood</span></h1>
+    <span class="stripe ui" data-t="cats">Burger · Tacos · Fajitas · Sushi</span><span class="stripe k" lang="ar">طازج · سخون · لذيذ</span>
+    <p class="lead" data-t="lead">Le fast food préféré de Souk Ahras. Commandez en 1 minute sur WhatsApp, on vous livre partout en ville.</p>
+    <div class="btns"><a class="btn red" href="#menu" data-t="order">Commander maintenant</a><a class="btn" href="tel:+213670030341">📞 0670 03 03 41</a></div>
+    <div class="chips"><span data-t="h1">🕚 11h – 21h</span><span data-t="h2">Fermé le vendredi</span><span data-t="h3">🛵 Livraison 150 – 250 DA</span></div>
   </div>
-  <img class="dish" src="burger.jpg" alt="Burger El Paso avec frites">
-</header>
+  <div class="shot"><img src="img/hero.jpg" alt="Smash burger El Paso"><div class="badge">طازج<br>سخون<br>لذيذ</div></div>
+</div></header>
 
-<main>
-<section id="menu">
-  <div class="wrap">
-    <h2>Notre menu</h2>
-    <div class="flourish">~ ❦ ~</div>
-    <div class="tabs" id="tabs" role="tablist"></div>
-    <div id="cat"></div>
+<div class="wrap"><div class="new">
+  <img src="img/sandwich-dc.jpg" alt="Sandwich double crispy">
+  <div><div class="kick" data-t="newk">Nouveauté</div><h2 class="serif">Sandwich double crispy</h2>
+  <p data-t="newp">Double poulet crispy, frites et sauce maison dans un pain croustillant.</p>
+  <div class="row" style="justify-content:flex-start;gap:16px"><span class="pr" style="font-size:2.2rem">650</span><button class="btn red" id="addNew" data-t="add">Ajouter</button></div></div>
+</div></div>
+
+<section id="menu"><div class="wrap">
+  <h2 class="ttl serif" data-t="menu">Notre menu</h2><div class="orn">~ ❦ ~</div>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <div id="cat"></div>
+</div></section>
+
+<section id="infos"><div class="wrap">
+  <h2 class="ttl serif" data-t="visit">Venez nous voir</h2><div class="orn">~ ❦ ~</div>
+  <div class="info">
+    <div class="box"><h3 data-t="hT">Horaires</h3><p data-t="hD">Samedi – jeudi : 11h – 21h</p><p data-t="h2">Fermé le vendredi</p></div>
+    <div class="box"><h3 data-t="dT">Livraison</h3><p data-t="dD">Partout à Souk Ahras, de 150 à 250 DA selon le quartier.</p><p><a href="tel:+213670030341">0670 03 03 41</a></p></div>
+    <div class="box"><h3 data-t="aT">Adresse</h3><p data-t="aD">400, Souk Ahras</p><p><a href="https://maps.app.goo.gl/rGrBg8CftfpnTNKCA" target="_blank" rel="noopener" data-t="route">Itinéraire Google Maps</a></p></div>
   </div>
-</section>
+  <iframe class="map" title="Carte El Paso Food" loading="lazy" src="https://www.google.com/maps?q=El+Paso+Food+Souk+Ahras&output=embed"></iframe>
+</div></section>
 
-<section id="infos">
-  <div class="wrap">
-    <h2>Venez nous voir</h2>
-    <div class="flourish">~ ❦ ~</div>
-    <div class="info">
-      <div class="box">
-        <h3>Horaires</h3>
-        <p>Ouvert de <b>11h à 21h</b>, 6 jours sur 7</p>
-        <h3 style="margin-top:20px">Livraison disponible</h3>
-        <p>Appelez-nous pour commander :</p>
-        <p><a class="btn red" href="tel:+213670030341">0670 03 03 41</a></p>
-        <h3 style="margin-top:20px">Adresse</h3>
-        <p>Souk Ahras</p>
-        <p><a class="btn" href="https://maps.app.goo.gl/rGrBg8CftfpnTNKCA" target="_blank" rel="noopener">Itinéraire Google Maps</a></p>
-      </div>
-      <iframe class="map" title="Carte El Paso Food" loading="lazy" src="https://www.google.com/maps?q=El+Paso+Food+Souk+Ahras&output=embed"></iframe>
-    </div>
-  </div>
-</section>
-</main>
+<footer><a href="https://www.facebook.com/share/1CgPuoPnrW" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/el_paso_41/" target="_blank" rel="noopener">Instagram @el_paso_41</a><a href="tel:+213670030341">0670 03 03 41</a></footer>
 
-<footer><a href="https://www.facebook.com/share/1CgPuoPnrW" target="_blank" rel="noopener">Facebook : El Paso 41</a><a href="https://www.instagram.com/el_paso_41/" target="_blank" rel="noopener">Instagram : @el_paso_41</a><a href="tel:+213670030341">📞 06 70 03 03 41</a></footer>
-<a class="call" href="tel:+213670030341">📞 Commander</a>
-
+<button class="fab ui" id="fab"><span data-t="see">Voir le panier</span><span class="pr" id="fabT">0 DA</span></button>
+<div class="sheet" id="sheet"><div class="panel ui" role="dialog" aria-modal="true" aria-labelledby="ct">
+  <header><h2 class="serif" id="ct" data-t="cartT">Votre commande</h2><button class="x" id="close" aria-label="Fermer">✕</button></header>
+  <div class="lines" id="lines"></div>
+  <div class="tot"><span data-t="sub">Total</span><span id="tot">0 DA</span></div>
+  <p class="dl" data-t="dl">+ livraison 150 – 250 DA selon le quartier</p>
+  <select id="mode"><option value="d" data-t="mD">Livraison</option><option value="p" data-t="mP">À emporter</option></select>
+  <input id="nm" data-p="name" placeholder="Votre nom">
+  <input id="ad" data-p="addr" placeholder="Adresse / quartier">
+  <button class="btn wa" id="send" data-t="send">Envoyer sur WhatsApp</button>
+</div></div>
+<div class="toast" id="toast"></div>
 <script>
 const G="Gratiné : +100 DA (gruyère, camembert, cheddar, gouda ou mozzarella)";
 const M={
@@ -148,7 +180,7 @@ const M={
  {t:"Tacos spécial (taille standard)",i:[["Crevette",900],["Traditionnelle",850],["Poulet 3 fromages",700],["Thon",600]]},
  {n:"Sauces : mayo, classique, olive, burger, BBQ, algérienne, tartare, piquante, grecque, ail"}],
 "Fajitas":[{s:["S","M","L","XL"],n:G,i:[["Fajitas au choix",[400,600,800,1100],"Original, viande, crispy, kebda ou merguez"],["Fajitas poulet",[300,400,600,1000]]]}],
-"Sandwichs":[{n:G,i:[["Sandwich viande",400,"Viande 100g, frites, sauce tartare, sauce fromagère"],["Sandwich poulet",300,"Poulet 100g, frites, sauce algérienne, sauce fromagère"],["Sandwich kebda",400,"Foie 100g, frites, sauce ail, m3adnous"],["Sandwich crispy",400,"Poulet pané 100g, frites, sauce tartare, sauce fromagère"],["Sandwich merguez",400,"Merguez 100g, frites, sauce algérienne, oignon"],["Sandwich thon",400,"Thon 70g, frites, sauce algérienne, oignon, œuf"],["Sandwich frite omelette",180,"Frites, œuf, fromage blanc, sauce algérienne"]]}],
+"Sandwichs":[{n:G,i:[["Sandwich viande",400,"Viande 100g, frites, sauce tartare, sauce fromagère"],["Sandwich poulet",300,"Poulet 100g, frites, sauce algérienne, sauce fromagère"],["Sandwich kebda",400,"Foie 100g, frites, sauce ail, m3adnous"],["Sandwich crispy",400,"Poulet pané 100g, frites, sauce tartare, sauce fromagère"],["Sandwich merguez",400,"Merguez 100g, frites, sauce algérienne, oignon"],["Sandwich thon",400,"Thon 70g, frites, sauce algérienne, oignon, œuf"],["Sandwich double crispy",650,"Double poulet crispy, frites, sauce maison"],["Sandwich frite omelette",180,"Frites, œuf, fromage blanc, sauce algérienne"]]}],
 "Chicken crispy":[{t:"Tenders",s:["3 pcs","6 pcs","9 pcs"],i:[["Tender",[500,900,1300]],["Breasts",[400,800,1200]]]},{s:["4 pcs","8 pcs","12 pcs"],i:[["Mélange",[650,1100,1500]]]},
  {t:"Sticks cheese crispy",s:["2 pcs","4 pcs","6 pcs"],i:[["Gruyère",[400,600,900]],["Cheddar",[350,550,850]],["Mozzarella",[200,450,650]]]},
  {t:"Family box",i:[["Family box 1",1800,"4 burgers viande, 4 pièces mozzarella, 1 L boisson"],["Family box 2",2000,"4 burgers viande, 4 pièces breasts, 1 L boisson"],["Family box 3",2500,"4 burgers viande, 4 breasts, 4 mozzarella, 1 L boisson"]]}],
@@ -164,15 +196,44 @@ const M={
 "Frites":[{s:["S","M","L"],n:G,i:[["Frites",[100,150,200]],["+ Sauce",[50,100,150]],["+ Fromage",[100,200,300]],["+ Épices",[30,50,80]]]}],
 "Menu enfant":[{n:"Avec frites, jus et jeu surprise",i:[["Burger kids",600],["Nuggets kids",600],["Pizza kids",600]]}],
 "Boissons":[{i:[["Gazeuse 1 L",150],["Jus 1 L",150],["Eau minérale 1 L",50],["Gazeuse 33 cl",80],["Eau 0,5 L",30],["Jus 33 cl",70],["Jus canette 33 cl",80],["Gazeuse 24 cl",50],["Hamoud cannelle 33 cl",100],["Chocolat 20 cl",70],["Jus au lait 20 cl",50],["Jus 20 cl",40]]}]};
-const tabs=document.getElementById("tabs"),cat=document.getElementById("cat");
-function show(k){let c=0;
-  [...tabs.children].forEach(b=>b.setAttribute("aria-selected",b.textContent===k));
-  cat.innerHTML=M[k].map(g=>`${g.t?`<h3 class="gt">${g.t}</h3>`:""}<div class="menu-grid">${(g.i||[]).map(([n,p,d])=>
-    Array.isArray(p)?`<div class="it multi"><h3>${n}</h3>${d?`<p>${d}</p>`:""}<div class="sz">${p.map((x,j)=>`<span><small>${g.s[j]}</small><b>${x}</b></span>`).join("")}</div></div>`
-    :`<div class="it"><span class="n">${++c}</span><span class="price">${p}</span><h3>${n}</h3>${d?`<p>${d}</p>`:""}</div>`).join("")}</div>${g.n?`<p class="note">${g.n.replace(/^Gratiné/,"<span>Gratiné</span>")}</p>`:""}`).join("");
-}
-Object.keys(M).forEach(k=>{const b=document.createElement("button");b.textContent=k;b.setAttribute("role","tab");b.onclick=()=>show(k);tabs.append(b)});
-show("Burgers");
-</script>
-</body>
-</html>
+const IMG={"Tacos":"fajitas.jpg","Fajitas":"fajitas.jpg","Sandwichs":"sandwich.jpg","Chicken crispy":"crispy.jpg","Poutine & riz":"poutine.jpg","Salades & pasta":"pasta.jpg","Sushi":"sushi.jpg","Frites":"frites.jpg","Menu enfant":"kids.jpg","Boissons":"boissons.jpg"};
+function pic(k,g,n,i){if(k==="Burgers")return`b${i+1}.jpg`;if(n==="Sandwich double crispy")return"sandwich-dc.jpg";if(g.t==="Family box")return"family.jpg";if(g.t==="Salades")return"salade.jpg";return IMG[k]}
+const AR={cart:"السلة",mood:"أكل بنين، مود زين",cats:"برغر · تاكوس · فاهيتاس · سوشي",lead:"الفاست فود المفضل في سوق أهراس. اطلب في دقيقة عبر واتساب، ونوصلوك لأي بلاصة في المدينة.",order:"اطلب الآن",h1:"🕚 11:00 – 21:00",h2:"مغلق يوم الجمعة",h3:"🛵 التوصيل 150 – 250 دج",newk:"جديد",newp:"دجاج كريسبي مضاعف، فريت وصوص الدار في خبز مقرمش.",add:"أضف",menu:"المنيو",visit:"زورونا",hT:"أوقات العمل",hD:"من السبت إلى الخميس: 11:00 – 21:00",dT:"التوصيل",dD:"لكل سوق أهراس، من 150 إلى 250 دج حسب الحي.",aT:"العنوان",aD:"400، سوق أهراس",route:"الاتجاهات في Google Maps",see:"شوف السلة",cartT:"طلبيتك",sub:"المجموع",dl:"+ التوصيل 150 – 250 دج حسب الحي",mD:"توصيل",mP:"نجي نديها",send:"أرسل عبر واتساب",name:"الاسم",addr:"العنوان / الحي",empty:"السلة فارغة. اختر أطباقك من المنيو.",added:"تمت الإضافة ✓",need:"اكتب اسمك وعنوانك"};
+const FR={empty:"Votre panier est vide. Choisissez vos plats dans le menu.",added:"Ajouté ✓",need:"Indiquez votre nom et adresse"};
+const CAT_AR={"Burgers":"برغر","Tacos":"تاكوس","Fajitas":"فاهيتاس","Sandwichs":"سندويتشات","Chicken crispy":"دجاج كريسبي","Poutine & riz":"بوتين و رز","Salades & pasta":"سلطات و باستا","Sushi":"سوشي","Frites":"فريت","Menu enfant":"منيو الأطفال","Boissons":"مشروبات"};
+let lang="fr",cur="Burgers",cart=[];
+const $=id=>document.getElementById(id),T=k=>lang==="ar"?(AR[k]||FR[k]):FR[k];
+document.querySelectorAll("[data-t]").forEach(e=>e.dataset.fr=e.textContent);
+document.querySelectorAll("[data-p]").forEach(e=>e.dataset.fr=e.placeholder);
+try{cart=JSON.parse(localStorage.getItem("ep_cart"))||[];lang=localStorage.getItem("ep_lang")||"fr"}catch(e){}
+function setLang(l){lang=l;document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";$("lang").textContent=l==="ar"?"FR":"عربي";
+ document.querySelectorAll("[data-t]").forEach(e=>e.textContent=l==="ar"&&AR[e.dataset.t]?AR[e.dataset.t]:e.dataset.fr);
+ document.querySelectorAll("[data-p]").forEach(e=>e.placeholder=l==="ar"?AR[e.dataset.p]:e.dataset.fr);
+ try{localStorage.setItem("ep_lang",l)}catch(e){} tabsR();show(cur);draw()}
+$("lang").onclick=()=>setLang(lang==="ar"?"fr":"ar");
+function tabsR(){$("tabs").innerHTML=Object.keys(M).map(k=>`<button role="tab" aria-selected="${k===cur}" data-k="${k}">${lang==="ar"?CAT_AR[k]:k}</button>`).join("")}
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(b){show(b.dataset.k);tabsR();$("menu").scrollIntoView()}};
+function show(k){cur=k;let c=0;$("cat").innerHTML=M[k].map((g,gi)=>`${g.t?`<h3 class="gt">${g.t}</h3>`:""}<div class="grid">${(g.i||[]).map(([n,p,d],ii)=>{const id=gi+"-"+ii,src="img/"+pic(k,g,n,c++);
+ return`<div class="it"><img src="${src}" alt="${n}" loading="lazy"><div class="tx"><h3>${n}</h3>${d?`<p>${d}</p>`:""}${Array.isArray(p)
+ ?`<div class="sz">${p.map((x,j)=>`<button data-a="${id}" data-s="${j}" aria-label="Ajouter ${n} ${g.s[j]}"><small>${g.s[j]}</small><b>${x}</b> +</button>`).join("")}</div>`
+ :`<div class="row"><span class="pr">${p}</span><button class="add" data-a="${id}" aria-label="Ajouter ${n}">+</button></div>`}</div></div>`}).join("")}</div>${g.n?`<p class="note">${g.n}</p>`:""}`).join("")}
+$("cat").onclick=e=>{const b=e.target.closest("[data-a]");if(!b)return;const[gi,ii]=b.dataset.a.split("-"),g=M[cur][gi],[n,p]=g.i[ii],s=b.dataset.s;
+ add(s===undefined?n:`${n} (${g.s[s]})`,s===undefined?p:p[s])};
+$("addNew").onclick=()=>add("Sandwich double crispy",650);
+function add(n,p){const l=cart.find(x=>x.n===n);l?l.q++:cart.push({n,p,q:1});save();const t=$("toast");t.textContent=T("added");t.classList.add("on");setTimeout(()=>t.classList.remove("on"),1100)}
+function save(){try{localStorage.setItem("ep_cart",JSON.stringify(cart))}catch(e){}draw()}
+const total=()=>cart.reduce((s,l)=>s+l.p*l.q,0);
+function draw(){const q=cart.reduce((s,l)=>s+l.q,0);$("cnt").textContent=q;$("fab").classList.toggle("on",q>0);$("fabT").textContent=total()+" DA";$("tot").textContent=total()+" DA";
+ $("lines").innerHTML=cart.length?cart.map((l,i)=>`<div class="ln"><span class="nm">${l.n}<small>${l.p} DA</small></span><span class="q"><button data-i="${i}" data-d="-1" aria-label="moins">−</button>${l.q}<button data-i="${i}" data-d="1" aria-label="plus">+</button></span></div>`).join(""):`<p class="empty">${T("empty")}</p>`}
+$("lines").onclick=e=>{const b=e.target.closest("button");if(!b)return;const l=cart[b.dataset.i];l.q+=+b.dataset.d;if(l.q<1)cart.splice(b.dataset.i,1);save()};
+const open=v=>{$("sheet").classList.toggle("on",v);document.body.style.overflow=v?"hidden":""};
+$("openCart").onclick=$("fab").onclick=()=>open(true);$("close").onclick=()=>open(false);
+$("sheet").onclick=e=>{if(e.target.id==="sheet")open(false)};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")open(false)});
+$("mode").onchange=()=>$("ad").style.display=$("mode").value==="d"?"":"none";
+$("send").onclick=()=>{if(!cart.length)return;const d=$("mode").value==="d",nm=$("nm").value.trim(),ad=$("ad").value.trim();
+ if(!nm||(d&&!ad)){const t=$("toast");t.textContent=T("need");t.classList.add("on");setTimeout(()=>t.classList.remove("on"),1600);return}
+ const msg=`Commande El Paso Food\n\n${cart.map(l=>`• ${l.q} × ${l.n} = ${l.p*l.q} DA`).join("\n")}\n\nTotal : ${total()} DA${d?" (+ livraison)":""}\nMode : ${d?"Livraison":"À emporter"}\nNom : ${nm}${d?"\nAdresse : "+ad:""}`;
+ window.open("https://wa.me/213670030341?text="+encodeURIComponent(msg),"_blank")};
+setLang(lang);
+</script></body></html>
