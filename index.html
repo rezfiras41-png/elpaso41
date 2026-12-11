@@ -127,11 +127,11 @@ footer a{text-decoration:none}
     <div class="btns"><a class="btn red" href="#menu" data-t="order">Commander maintenant</a><a class="btn" href="tel:+213670030341">📞 0670 03 03 41</a></div>
     <div class="chips"><span data-t="h1">🕚 11h – 21h</span><span data-t="h2">Fermé le vendredi</span><span data-t="h3">🛵 Livraison 150 – 250 DA</span></div>
   </div>
-  <div class="shot"><img src="img/hero.jpg" alt="Smash burger El Paso"><div class="badge">Frais<br>Chaud<br>Délicieux</div></div>
+  <div class="shot"><img src="hero.jpg" alt="Smash burger El Paso"><div class="badge">Frais<br>Chaud<br>Délicieux</div></div>
 </div></header>
 
 <div class="wrap"><div class="new">
-  <img src="img/sandwich-dc.jpg" alt="Sandwich double crispy">
+  <img src="sandwich-dc.jpg" alt="Sandwich double crispy">
   <div><div class="kick" data-t="newk">Nouveauté</div><h2 class="serif">Sandwich double crispy</h2>
   <p data-t="newp">Double poulet crispy, frites et sauce maison dans un pain croustillant.</p>
   <div class="row" style="justify-content:flex-start;gap:16px"><span class="pr" style="font-size:2.2rem">650</span><button class="btn red" id="addNew" data-t="add">Ajouter</button></div></div>
@@ -208,7 +208,7 @@ const $=id=>document.getElementById(id),T=k=>FR[k];
 try{cart=JSON.parse(localStorage.getItem("ep_cart"))||[]}catch(e){}
 function tabsR(){$("tabs").innerHTML=Object.keys(M).map(k=>`<button role="tab" aria-selected="${k===cur}" data-k="${k}">${k}</button>`).join("")}
 $("tabs").onclick=e=>{const b=e.target.closest("button");if(b){show(b.dataset.k);tabsR();$("menu").scrollIntoView()}};
-function show(k){cur=k;let c=0;$("cat").innerHTML=M[k].map((g,gi)=>`${g.t?`<h3 class="gt">${g.t}</h3>`:""}<div class="grid">${(g.i||[]).map(([n,p,d],ii)=>{const id=gi+"-"+ii,src="img/"+pic(k,g,n,c++);
+function show(k){cur=k;let c=0;$("cat").innerHTML=M[k].map((g,gi)=>`${g.t?`<h3 class="gt">${g.t}</h3>`:""}<div class="grid">${(g.i||[]).map(([n,p,d],ii)=>{const id=gi+"-"+ii,src=pic(k,g,n,c++);
  return`<div class="it"><img src="${src}" alt="${n}" loading="lazy"><div class="tx"><h3>${n}</h3>${d?`<p>${d}</p>`:""}${Array.isArray(p)
  ?`<div class="sz">${p.map((x,j)=>`<button data-a="${id}" data-s="${j}" aria-label="Ajouter ${n} ${g.s[j]}"><small>${g.s[j]}</small><b>${x}</b> +</button>`).join("")}</div>`
  :`<div class="row"><span class="pr">${p}</span><button class="add" data-a="${id}" aria-label="Ajouter ${n}">+</button></div>`}</div></div>`}).join("")}</div>${g.n?`<p class="note">${g.n}</p>`:""}`).join("")}
